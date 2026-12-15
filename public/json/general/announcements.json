@@ -1,5 +1,10 @@
 { 
   "data": [ 
+             {
+              "text": "Shortlisted Candidates for Written Test and Interview (Ph.D. Admissions 2026-27 - January 2027 Session)",
+              "link": "/Phd_Admission/ECE_CSE_MEC_SH-PhD_interview_2026_Jan.pdf",
+              "isNew": true
+             },
             {
              "text": "EXTENSION OF THE SUBMISSION DATE FOR THE TENDER NOTICE – HIRING OF VEHICLES",
               "link": "/tenders/Tender_Extension_Notice_10_12_26.pdf",
@@ -142,7 +147,7 @@
     {
       "text": "Shortlisted Candidates for Written Test and Interview (Ph.D. Admissions 2026-27 - July 2026 Session)",
       "link": "/Phd_Admission/ECE_CSE_MEC_SH-PhD_Shortlisted _2026.pdf",
-       "isNew": true
+       "isNew": false
     },
     {
       "text": "[Modified] Tender Notification for Providing Mess Services in the Hostel at the Institute campus of IIIT Tiruchirappalli",
@@ -162,7 +167,7 @@
      {
       "text": "Ph.D. Admissions 2026-27 (July 2026 Session)",
       "link": "http://phdadmission.iiitt.ac.in/",
-      "isNew": true
+      "isNew": false
     },
     {
            "text": "80th Independence Day Celebration 2026 – Live Streaming",
