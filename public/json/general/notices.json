@@ -1,6 +1,13 @@
 {
     "data": [
              {
+            "title": " List of Holidays for the Year 2027 ",
+            "description": "List of Holidays for the Year 2027 ",
+            "link": "notices/List of Holidays 2027.pdf",
+            "isNew": true,
+            "date": "24/12/2026"
+             },
+             {
             "title": "End Laboratory Examination Schedule Odd Semester First Year (2026-27) PROGRAMME: B.TECH. ",
             "description": "End Laboratory Examination Schedule Odd Semester First Year (2026-27) PROGRAMME: B.TECH.",
             "link": "notices/Exam_Schedule_2026/End Laboratory Examination Schedule Odd Semester_First Year_26-27.pdf",
@@ -207,7 +214,7 @@
             "title": "Ph.D. Viva-Voce Notification - Mr.Vengala Narender (Dept. Science & Humanities)",
             "description": "Ph.D. Viva-Voce Notification - Mr.Vengala Narender (Dept. Science & Humanities)",
             "link": "notices/Narender Viva-voce notification.pdf",
-            "isNew": true,
+            "isNew": false,
             "date": "07/01/2026"
         },
         {
@@ -228,7 +235,7 @@
             "title": " List of Holidays for the Year 2026 ",
             "description": " List of Holidays for the Year 2026 ",
             "link": "notices/List of Holidays - 2026.pdf",
-            "isNew": true,
+            "isNew": false,
             "date": "11/12/2025"
         },
         {
@@ -242,7 +249,7 @@
             "title": " (Updated) End Exam B.Tech.1st year Odd semester(2025-26) Time table ",
             "description": "End Exam B.Tech. 1st year Odd semester(2025-26) Time table",
             "link": "notices/Exam_schedule_2025/End examination schedule 1st  2025-26 Odd sem.pdf",
-            "isNew": true,
+            "isNew": false,
             "date": "28/11/2025"
         },
         {
