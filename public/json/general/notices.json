@@ -1,6 +1,13 @@
 {
     "data": [
              {
+            "title": "ACADEMIC CALENDAR EVEN SEMESTER 2026-27",
+            "description": "ACADEMIC CALENDAR EVEN SEMESTER 2026-27",
+            "link": "notices/Academic_calendar_EVEN_26-27_no_highlight.pdf",
+            "isNew": true,
+            "date": "25/12/2026"
+             },
+             {
             "title": " List of Holidays for the Year 2027 ",
             "description": "List of Holidays for the Year 2027 ",
             "link": "notices/List of Holidays 2027.pdf",
@@ -95,14 +102,14 @@
             "title": "ACADEMIC CALENDAR – ODD SEMESTER 2026–27 (I - Year UG, PG & Ph.D. Programmes)",
             "description": "ACADEMIC CALENDAR – ODD SEMESTER 2026–27 (I - Year  UG, PG & Ph.D. Programmes)",
             "link": "admission/Academic calendar_ODD SEM I Year_2026.pdf",
-            "isNew": true,
+            "isNew": false,
             "date": "19/08/2026"
           },
         {
             "title": "ACADEMIC CALENDAR – ODD SEMESTER 2026–27 (II Year Onwards for UG, PG & Ph.D. Programmes)",
             "description": "ACADEMIC CALENDAR – ODD SEMESTER 2026–27 (II Year Onwards for UG, PG & Ph.D. Programmes)",
             "link": "notices/Academic calendar_ODD_2026( UG ,PG, PhD-From II Year).pdf",
-            "isNew": true,
+            "isNew": false,
             "date": "15/07/2026"
         },
         {
